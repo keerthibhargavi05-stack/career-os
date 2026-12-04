@@ -1,0 +1,6 @@
+{
+  "name": "CareerGrow AI",
+  "description": "Personal Career Growth Ecosystem for AI-guided skill roadmaps, resume positioning, mock interviews, and opportunity tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
